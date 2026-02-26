@@ -2,13 +2,17 @@
 
 import React from "react";
 import { motion } from "framer-motion";
+import { useInspirationStore } from "@/store/useInspirationStore";
 
 /**
  * Sky component occupies the top 60% of the screen.
  * It features a Monet-style background and the pulsing 'Dream Star' (Jimini).
  */
 export default function Sky() {
+    const setViewMode = useInspirationStore((state) => state.setViewMode);
+
     const handleClick = () => {
+        setViewMode("gallery");
         console.log("Coming Soon: Inspiration Flow");
     };
 
