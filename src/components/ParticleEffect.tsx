@@ -110,7 +110,8 @@ export default function ParticleEffect() {
     return (
         <canvas
             ref={canvasRef}
-            className="fixed inset-0 pointer-events-none z-[50]"
+            id="particle-canvas"
+            className="fixed inset-0 pointer-events-none"
         />
     );
 }

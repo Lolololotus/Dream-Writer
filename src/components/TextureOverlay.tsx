@@ -8,7 +8,10 @@ import React from "react";
  */
 export default function TextureOverlay() {
     return (
-        <div className="fixed inset-0 pointer-events-none z-[9999] opacity-[0.12] mix-blend-multiply">
+        <div
+            id="texture-overlay-container"
+            className="fixed inset-0 pointer-events-none opacity-[0.12] mix-blend-multiply"
+        >
             <svg className="w-full h-full opacity-0 invisible" aria-hidden="true">
                 <filter id="noiseFilter">
                     <feTurbulence

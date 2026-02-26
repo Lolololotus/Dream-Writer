@@ -56,6 +56,21 @@ export default function Gallery() {
         setCurrentImageIndex((currentImageIndex - 1 + images.length) % images.length);
     };
 
+    useEffect(() => {
+        // Attempt Fullscreen
+        if (document.documentElement.requestFullscreen) {
+            document.documentElement.requestFullscreen().catch(() => {
+                console.log("Fullscreen request denied or blocked by user interaction");
+            });
+        }
+
+        return () => {
+            if (document.fullscreenElement && document.exitFullscreen) {
+                document.exitFullscreen();
+            }
+        };
+    }, []);
+
     return (
         <motion.div
             initial={{ opacity: 0 }}
