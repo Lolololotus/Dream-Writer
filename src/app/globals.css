@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-indigo-night: #1A1B26;
+  --color-star-gold: #FFD700;
+  --color-star-glow: #FFF9C4;
+  --font-nanum: var(--font-nanum-myeongjo);
+}
+
+:root {
+  --background: #1A1B26;
+  --foreground: #FFF9C4;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-nanum), serif;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+}
+
+/* Base style for the interactive sections */
+.sky-region {
+  height: 60%;
+  position: relative;
+}
+
+.sea-region {
+  height: 40%;
+  position: relative;
+}
